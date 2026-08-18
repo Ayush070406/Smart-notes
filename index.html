@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart AI Notes — Turn your notes into knowledge.</title>
+  <meta name="description" content="Smart AI Notes is an AI-powered study workspace for students to organize, summarize, and master their study notes.">
+  
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar-header" id="top">
+    <div class="container navbar-container">
+      <a href="#top" class="nav-logo" id="app-logo" title="Smart AI Notes Logo (Click 5x for a secret!)">
+        <img src="assets/logo.svg" alt="Smart AI Notes Logo" class="logo-img" width="36" height="36">
+        <span class="logo-text">Smart AI Notes</span>
+      </a>
+
+      <nav class="nav-links" id="nav-menu" aria-label="Main Navigation">
+        <a href="#features" class="nav-link">Features</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#preview" class="nav-link">Preview</a>
+        <a href="#demo" class="nav-cta btn btn-primary nav-mobile-cta">Get Started</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark / light mode">
+          <svg class="theme-icon sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="theme-icon moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <a href="#demo" class="btn btn-primary nav-desktop-cta">Get Started</a>
+        <button class="hamburger-btn" id="hamburger-toggle" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-container">
+        <!-- Hero Left Column: Copy & Actions -->
+        <div class="hero-content scroll-reveal">
+          <div class="hero-badge">
+            <span class="badge-sparkle">✨</span>
+            <span class="badge-text">AI-Powered Study Workspace</span>
+          </div>
+          <h1 class="hero-title">Turn your notes into knowledge.</h1>
+          <p class="hero-subtitle">
+            Smart AI Notes helps you organize, understand and revisit your notes without the clutter.
+          </p>
+          <div class="hero-actions">
+            <a href="#demo" class="btn btn-primary btn-lg">Start Learning</a>
+            <a href="#how-it-works" class="btn btn-secondary btn-lg">See How It Works</a>
+          </div>
+          <div class="hero-trust-indicator">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <span>Honest, student-first design • 100% Static &amp; Private</span>
+          </div>
+        </div>
+
+        <!-- Hero Right Column: Realistic Product Dashboard Mockup -->
+        <div class="hero-visual scroll-reveal">
+          <div class="dashboard-mockup">
+            <!-- Window Header -->
+            <div class="mockup-header">
+              <div class="mockup-dots">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+              </div>
+              <div class="mockup-search-bar">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <span>Search Operating Systems notes...</span>
+              </div>
+              <div class="mockup-user-status">
+                <span class="status-dot"></span> Active
+              </div>
+            </div>
+
+            <!-- Window Body Grid -->
+            <div class="mockup-body">
+              <!-- Sidebar -->
+              <aside class="mockup-sidebar">
+                <div class="sidebar-title">SUBJECTS</div>
+                <ul class="sidebar-list">
+                  <li class="sidebar-item active">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Operating Systems
+                  </li>
+                  <li class="sidebar-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Data Structures
+                  </li>
+                  <li class="sidebar-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Computer Networks
+                  </li>
+                  <li class="sidebar-item">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+                    Database Systems
+                  </li>
+                </ul>
+              </aside>
+
+              <!-- Main Content Pane -->
+              <div class="mockup-content">
+                <div class="note-meta-bar">
+                  <span class="note-subject-tag">Operating Systems</span>
+                  <span class="note-time">Updated 10m ago</span>
+                </div>
+                <h3 class="note-heading">Process Scheduling &amp; Memory</h3>
+
+                <!-- AI Summary Block -->
+                <div class="ai-summary-card">
+                  <div class="ai-card-badge">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <span>AI Summary</span>
+                  </div>
+                  <ul class="summary-bullets">
+                    <li><strong>Process scheduling:</strong> Manages CPU execution time among active processes efficiently.</li>
+                    <li><strong>Memory management:</strong> Controls RAM allocation and virtual memory paging.</li>
+                    <li><strong>Deadlocks:</strong> Prevented by breaking circular wait and mutual exclusion rules.</li>
+                  </ul>
+                </div>
+
+                <!-- Progress Indicator -->
+                <div class="understanding-widget">
+                  <div class="widget-header">
+                    <span class="widget-title">Topic Understanding</span>
+                    <span class="widget-percentage">82%</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar-fill" style="width: 82%;"></div>
+                  </div>
+                  <div class="widget-footer">
+                    <span>Status: High Mastery</span>
+                    <span>4 Key Concepts</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features-section" id="features">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">Everything you need to study smarter.</h2>
+          <p class="section-subtitle">Core capabilities designed to turn messy notes into structured, retainable knowledge.</p>
+        </div>
+
+        <div class="features-grid">
+          <!-- Feature 1 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+            <h3 class="feature-title">AI Summaries</h3>
+            <p class="feature-desc">Turn long notes into concise explanations without losing critical context or core formulas.</p>
+          </div>
+
+          <!-- Feature 2 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+              </svg>
+            </div>
+            <h3 class="feature-title">Smart Organization</h3>
+            <p class="feature-desc">Keep subjects, topics and notes organized automatically with intelligent tag hierarchies.</p>
+          </div>
+
+          <!-- Feature 3 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="20" x2="18" y2="10"></line>
+                <line x1="12" y1="20" x2="12" y2="4"></line>
+                <line x1="6" y1="20" x2="6" y2="14"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Learning Progress</h3>
+            <p class="feature-desc">See which topics you understand and which need revision using objective recall scores.</p>
+          </div>
+
+          <!-- Feature 4 -->
+          <div class="feature-card scroll-reveal">
+            <div class="feature-icon-wrapper">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#6366F1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"></circle>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+              </svg>
+            </div>
+            <h3 class="feature-title">Focused Search</h3>
+            <p class="feature-desc">Find the exact note or concept you need quickly across all your subjects in milliseconds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE DEMO SECTION -->
+    <section class="demo-section" id="demo">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <div class="section-badge">INTERACTIVE DEMO</div>
+          <h2 class="section-title">See AI Summarization in Action</h2>
+          <p class="section-subtitle">Experience how Smart AI Notes transforms raw lecture text into instant, high-yield study insights.</p>
+        </div>
+
+        <div class="demo-card scroll-reveal">
+          <div class="demo-controls">
+            <span class="demo-select-label">Choose sample note:</span>
+            <div class="demo-preset-buttons">
+              <button class="preset-btn active" data-preset="os">Operating Systems</button>
+              <button class="preset-btn" data-preset="ds">Data Structures</button>
+              <button class="preset-btn" data-preset="bio">Biology</button>
+            </div>
+          </div>
+
+          <div class="demo-grid">
+            <!-- Raw Note Input Side -->
+            <div class="demo-input-pane">
+              <div class="pane-header">
+                <span class="pane-title">Raw Lecture Note</span>
+                <span class="char-count" id="raw-word-count">128 words</span>
+              </div>
+              <div class="raw-note-box" id="raw-note-text">
+                An Operating System (OS) is software that manages computer hardware resources and provides common services for computer programs. Time-sharing operating systems schedule tasks for efficient use of the system and may also include accounting software for cost allocation of processor time, mass storage, printing, and other resources. For hardware functions such as input and output and memory allocation, the operating system acts as an intermediary between programs and the computer hardware.
+              </div>
+            </div>
+
+            <!-- Action Divider Button -->
+            <div class="demo-action-center">
+              <button class="btn btn-primary summarize-btn" id="summarize-trigger">
+                <svg class="btn-sparkle-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                <span class="btn-text">Summarize Note</span>
+              </button>
+            </div>
+
+            <!-- Output Side -->
+            <div class="demo-output-pane">
+              <div class="pane-header">
+                <span class="pane-title">AI Summary &amp; Key Concepts</span>
+                <span class="output-status" id="output-status-tag">Ready</span>
+              </div>
+              
+              <div class="output-placeholder" id="summary-placeholder">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#94A3B8" stroke-width="1.5"><path d="M13 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><polyline points="13 2 13 9 20 9"/></svg>
+                <p>Click <strong>"Summarize Note"</strong> above to test the AI summary pipeline.</p>
+              </div>
+
+              <div class="summary-result-content hidden" id="summary-result-content">
+                <div class="summary-result-header">
+                  <span class="result-badge">✨ Generated Insights</span>
+                  <button class="reset-demo-btn" id="reset-demo-btn" title="Reset summary preview">Reset</button>
+                </div>
+                
+                <blockquote class="ai-summary-quote" id="summary-quote-text">
+                  An operating system manages computer hardware and provides shared services that allow applications to execute reliably and efficiently.
+                </blockquote>
+
+                <div class="key-concepts-section">
+                  <div class="concepts-label">Key Concepts Identified:</div>
+                  <div class="concepts-tags" id="concepts-tags-container">
+                    <span class="concept-tag">Hardware Allocation</span>
+                    <span class="concept-tag">Process Scheduling</span>
+                    <span class="concept-tag">Memory Management</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS SECTION -->
+    <section class="how-it-works-section" id="how-it-works">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">How Smart AI Notes Works</h2>
+          <p class="section-subtitle">A straightforward workflow built to fit right into your existing study habits.</p>
+        </div>
+
+        <div class="steps-grid">
+          <!-- Step 1 -->
+          <div class="step-card scroll-reveal">
+            <div class="step-number">01</div>
+            <h3 class="step-title">Capture</h3>
+            <p class="step-subtitle">Add your notes.</p>
+            <p class="step-desc">Paste raw lecture text, type quick bullet points, or paste study materials into your subjects.</p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="step-card scroll-reveal">
+            <div class="step-number">02</div>
+            <h3 class="step-title">Understand</h3>
+            <p class="step-subtitle">Let AI turn them into concise insights.</p>
+            <p class="step-desc">Extract key points, clear summaries, and essential concepts automatically without manual editing.</p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="step-card scroll-reveal">
+            <div class="step-number">03</div>
+            <h3 class="step-title">Learn</h3>
+            <p class="step-subtitle">Review, revise and track your progress.</p>
+            <p class="step-desc">Track understanding percentages over time so you know exactly which topics to review before exams.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUCT PREVIEW SECTION -->
+    <section class="preview-section" id="preview">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <h2 class="section-title">Product Preview</h2>
+          <p class="section-subtitle">Designed to maintain structure, speed, and clarity across all your courses.</p>
+        </div>
+
+        <div class="preview-showcase scroll-reveal">
+          <div class="preview-window">
+            <div class="preview-nav-tabs">
+              <button class="preview-tab active" data-tab="mastery">Subject Mastery Matrix</button>
+              <button class="preview-tab" data-tab="activity">Study Activity &amp; Recall</button>
+            </div>
+
+            <div class="preview-tab-content active" id="tab-mastery">
+              <div class="mastery-grid">
+                <div class="subject-card">
+                  <div class="subject-header">
+                    <span class="subject-name">Operating Systems</span>
+                    <span class="subject-score text-success">82% Mastery</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar-fill" style="width: 82%;"></div>
+                  </div>
+                  <p class="subject-status">14 notes summarized • 2 topics due for revision</p>
+                </div>
+
+                <div class="subject-card">
+                  <div class="subject-header">
+                    <span class="subject-name">Data Structures &amp; Algorithms</span>
+                    <span class="subject-score text-success">94% Mastery</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar-fill" style="width: 94%;"></div>
+                  </div>
+                  <p class="subject-status">22 notes summarized • Exam ready</p>
+                </div>
+
+                <div class="subject-card">
+                  <div class="subject-header">
+                    <span class="subject-name">Computer Networks</span>
+                    <span class="subject-score text-warning">68% Mastery</span>
+                  </div>
+                  <div class="progress-bar-container">
+                    <div class="progress-bar-fill bg-warning" style="width: 68%;"></div>
+                  </div>
+                  <p class="subject-status">9 notes summarized • Recommended focus area</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="preview-tab-content hidden" id="tab-activity">
+              <div class="activity-stats-grid">
+                <div class="stat-box">
+                  <div class="stat-value">24</div>
+                  <div class="stat-label">Notes Processed This Week</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-value">88%</div>
+                  <div class="stat-label">Average Concepts Retained</div>
+                </div>
+                <div class="stat-box">
+                  <div class="stat-value">3.5 hrs</div>
+                  <div class="stat-label">Estimated Study Time Saved</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer-section">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <a href="#top" class="footer-logo">
+          <img src="assets/logo.svg" alt="Smart AI Notes Logo" width="28" height="28">
+          <span>Smart AI Notes</span>
+        </a>
+        <p class="footer-tagline">Built to make studying simpler.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#features" class="footer-link">Features</a>
+        <a href="#how-it-works" class="footer-link">How it works</a>
+        <a href="#preview" class="footer-link">Preview</a>
+      </div>
+    </div>
+    
+    <div class="container footer-bottom">
+      <p class="copyright-text">Smart AI Notes — Submission for Acdyon Technologies Frontend Challenge (Part 2).</p>
+    </div>
+  </footer>
+
+  <!-- SECRET EASTER EGG TOAST NOTIFICATION -->
+  <div class="easter-egg-toast hidden" id="easter-egg-toast" role="alert" aria-live="polite">
+    <span class="toast-icon">🎓</span>
+    <div class="toast-body">
+      <strong>Secret Unlocked!</strong>
+      <span>Study Mode 100% Activated. You are ready to crush your exams!</span>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
